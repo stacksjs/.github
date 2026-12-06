@@ -32,7 +32,21 @@
 - [TinkerBelle](https://github.com/stacksjs/tinkerbelle) - Run TypeScript against your app locally or on a server.
 - [Postline](https://github.com/stacksjs/postline) - Self-hosted social publishing with scheduling, analytics, and a unified inbox.
 
-[Barista](https://github.com/stacksjs/barista), [Pomodoro](https://github.com/stacksjs/pomodoro), and [ImageOptimization](https://github.com/stacksjs/image-optimization) are also available, alongside [AnalyticsHQ](https://github.com/stacksjs/analyticshq), and [HQ.support](https://github.com/stacksjs/hq.support).
+[Barista](https://github.com/stacksjs/barista), [Pomodoro](https://github.com/stacksjs/pomodoro), and [ImageOptimization](https://github.com/stacksjs/image-optimization) are also available.
+
+## HQ apps
+
+Tools for running software in production, each a Stacks app with its own site, repository and accounts. They live in the [HQ Orgs](https://hqorgs.com) organization, and a new Stacks app is scaffolded with an environment key for each.
+
+| App | What it does |
+| --- | --- |
+| [BugHQ](https://github.com/hqorgs/bughq) | Error tracking. Captures production errors, groups duplicates into issues and shows their impact. |
+| [LogHQ](https://github.com/hqorgs/loghq) | Log management. Ship structured logs over HTTP, then search, filter and correlate them. |
+| [StatusHQ](https://github.com/hqorgs/statushq) | Status pages and uptime monitoring for HTTP, TLS, DNS, domain expiry and heartbeats. |
+| [AnalyticsHQ](https://github.com/hqorgs/analyticshq) | Privacy-first web analytics on Postgres. |
+| [CommsHQ](https://github.com/hqorgs/commshq) | Email and SMS campaigns, automation, publishing and commerce marketing for creators. |
+| [HQ.support](https://github.com/hqorgs/hq.support) | Customer support with a shared inbox, an embeddable messenger, tickets and knowledge. |
+| [MapsHQ](https://github.com/hqorgs/mapshq) | Address typeahead and geocoding for North America and Europe. In development. |
 
 ## Libraries and CLIs
 
